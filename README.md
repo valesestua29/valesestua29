@@ -4,13 +4,14 @@ Soy una apasionada desarrolladora web con un enfoque en **diseño UX/UI** y **pr
 
 ## 🚀 Proyectos Destacados
 
+### [Entre Amigos-Web](https://valesestua29.github.io/EntreAmigos-Web/)
+Este proyecto se desarrollo como parte de las prácticas de front-end de TalentoTech, utilizando tecnologías fundamentales como **HTML**, **CSS** y **JavaScript**. El objetivo principal es aplicar y demostrar habilidades en diseño responsivo y animaciones, creando interfaces de usuario atractivas y funcionales.
+
 ### [Serenfolia-Web](https://valesestua29.github.io/Serenfolia-Web/)
 Una página web desarrollada con **HTML**, **CSS** y **JavaScript**, que explora el diseño de interfaces intuitivas. Inspirada en la naturaleza, **Serenfolia** combina estética y funcionalidad para crear una experiencia de usuario atractiva y fluida.
 
 ### Mis Proyectos Actuales
-- 🛠 [Proyecto Web en Desarrollo - Elunbekannt](#): Desarrollo de un sitio web interactivo para un **streamer**, que incluye la visualización de su stream en vivo, un carrusel dinámico con tarjetas que muestran sus eventos y proyectos, y un formulario para que los usuarios puedan contactarse.
-- 🛠 [Proyecto React en Desarrollo - Ecommerce para "Amor de Flor"](#): Creación de un **eCommerce en React** para la marca "Amor de Flor", con un diseño moderno y una experiencia de usuario fluida para facilitar las compras en línea.
-- 📱 [App para curso UX/UI](#): Desarrollo de una aplicación móvil como parte de un curso de UX/UI, diseñada para mejorar la interacción de los usuarios a través de interfaces intuitivas y atractivas.
+- 📱 [App para curso UX/UI](https://www.figma.com/design/6ucR7MmokqrHclxteZm0TZ/LibreLibro-TalentoTech?node-id=0-1&t=JrI9a5NBHoBOkFqT-1): Desarrollo de una aplicación móvil como parte de un curso de UX/UI, diseñada para mejorar la interacción de los usuarios a través de interfaces intuitivas y atractivas.
 - 🎨 [Branding para marcas](#): Diseño de branding para marcas como **Amor de Flor** y **La Chica del Aro**, creando identidades visuales impactantes y coherentes.
 - 📅 [Community Manager](#): Gestión de redes sociales y creación de **calendarios de contenido** para mantener una presencia constante y atractiva en plataformas como Instagram.
 
@@ -33,7 +34,7 @@ Una página web desarrollada con **HTML**, **CSS** y **JavaScript**, que explora
 - Mejorar mis habilidades en animación web y diseño 3D.
 
 ## 📫 ¿Cómo puedes contactarme?
-- [LinkedIn](#)
+- [LinkedIn](https://www.linkedin.com/in/valesestua29/)
 - [Instagram](https://www.instagram.com/valesestua/)
 
 ¡Gracias por visitar mi perfil! 😄

@@ -1,40 +1,122 @@
-# 👋 Hola, soy Valeria!
+# 👋 Hi, I'm Valeria!
 
-Soy una apasionada desarrolladora web con un enfoque en **diseño UX/UI** y **proyectos creativos**. Me encanta combinar creatividad y tecnología para crear experiencias digitales únicas. Actualmente, estoy trabajando en varios proyectos interesantes que incluyen diseño en Figma, diseño en herramientas graficas como photoshop e ilustrator y desarrollo en diferentes lenguajes de programacion .
+I'm a **UX/UI Designer** with a background in **Graphic Design** and knowledge of **Front-End Development**.
 
-## 🚀 Proyectos Destacados
+I enjoy designing accessible, user-centered digital experiences by combining research, visual design, and interaction design. My goal is to create intuitive products that are both functional and visually engaging.
 
-### [Entre Amigos-Web](https://valesestua29.github.io/EntreAmigos-Web/)
-Este proyecto se desarrollo como parte de las prácticas de front-end de TalentoTech, utilizando tecnologías fundamentales como **HTML**, **CSS** y **JavaScript**. El objetivo principal es aplicar y demostrar habilidades en diseño responsivo y animaciones, creando interfaces de usuario atractivas y funcionales.
+Currently, I'm expanding my UX/UI portfolio while exploring accessibility, design systems, and product thinking.
 
-### [Serenfolia-Web](https://valesestua29.github.io/Serenfolia-Web/)
-Una página web desarrollada con **HTML**, **CSS** y **JavaScript**, que explora el diseño de interfaces intuitivas. Inspirada en la naturaleza, **Serenfolia** combina estética y funcionalidad para crear una experiencia de usuario atractiva y fluida.
+---
 
-### Mis Proyectos Actuales
-- 📱 [App para curso UX/UI](https://www.figma.com/design/6ucR7MmokqrHclxteZm0TZ/LibreLibro-TalentoTech?node-id=0-1&t=JrI9a5NBHoBOkFqT-1): Desarrollo de una aplicación móvil como parte de un curso de UX/UI, diseñada para mejorar la interacción de los usuarios a través de interfaces intuitivas y atractivas.
-- 🎨 [Branding para marcas](#): Diseño de branding para marcas como **Amor de Flor** y **La Chica del Aro**, creando identidades visuales impactantes y coherentes.
-- 📅 [Community Manager](#): Gestión de redes sociales y creación de **calendarios de contenido** para mantener una presencia constante y atractiva en plataformas como Instagram.
+# 🚀 Featured Projects
 
+## 📚 Hoobooks
 
-## 🔧 Tecnologías y Herramientas
+A mobile application designed to simplify book exchanges between readers.
 
-- **Lenguajes**: HTML, CSS, JavaScript
-- **Frameworks/Librerías**: React, Bootstrap
-- **Diseño**: Figma, Photoshop, Illustrator
-- **Otras herramientas**: Git, GitHub, VSCode
+The project focuses on creating an intuitive user experience through clear navigation, a warm visual identity, and a scalable interface system.
 
-## 🌱 Actualmente estoy aprendiendo...
-- **JavaScript** y **React** avanzado.
-- **C** para el desarrollo de software a nivel más bajo.
-- **Diseño UX/UI** enfocado en mejorar la experiencia del usuario.
-- **Curso de Community Manager**, optimizando la gestión de redes sociales y estrategias de contenido.
+**Role**
+- UX Research
+- User Flows
+- Wireframes
+- UI Design
+- Interactive Prototype
 
-## 🎯 Objetivos a Corto Plazo
-- Subir más proyectos de código abierto a GitHub.
-- Mejorar mis habilidades en animación web y diseño 3D.
+---
 
-## 📫 ¿Cómo puedes contactarme?
-- [LinkedIn](https://www.linkedin.com/in/valesestua29/)
-- [Instagram](https://www.instagram.com/valesestua/)
+## ♿ NEXA
 
-¡Gracias por visitar mi perfil! 😄
+An accessibility-first platform for virtual learning environments.
+
+NEXA aims to improve digital inclusion by providing accessibility tools that help students personalize their learning experience inside educational platforms.
+
+**Role**
+- UX Research
+- Benchmarking
+- Information Architecture
+- UI Design
+- Design System
+- Accessibility
+- Product Documentation
+
+---
+
+## 🌿 Serenfolia
+
+A responsive website inspired by nature, created to explore interface design principles while balancing aesthetics and usability.
+
+**Technologies**
+HTML • CSS • JavaScript
+
+---
+
+## ☕ Entre Amigos
+
+A responsive front-end project focused on practicing layout, animations, and modern web interfaces.
+
+**Technologies**
+HTML • CSS • JavaScript
+
+---
+
+# 💼 Current Focus
+
+- 🎨 Building my UX/UI portfolio
+- ♿ Accessibility & Inclusive Design
+- 📚 UX/UI Design Course
+- 🖌 Branding & Visual Identity projects
+- 📱 Mobile Product Design
+
+---
+
+# 🛠 Tools
+
+## UX/UI
+
+- Figma
+- FigJam
+
+## Adobe
+
+- Illustrator
+- Photoshop
+- InDesign
+
+## Development
+
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+
+---
+
+# 🌱 Currently Learning
+
+- Motion Design & Microinteractions
+- Google Analytics 4 (GA4)
+- Hotjar
+- A/B Testing
+- Product Thinking
+
+---
+
+# 🎯 2026 Goals
+
+- Build a strong UX/UI portfolio
+- Document projects professionally on GitHub
+- Expand my Design System knowledge
+- Improve accessibility expertise
+- Create more real-world case studies
+
+---
+
+# 📫 Let's Connect
+
+- 💼 LinkedIn www.linkedin.com/in/valeriasestua
+- 🎨 Behance https://www.behance.net/valesestua
+- 🌐 Portfolio *(coming soon)*
+
+Thanks for visiting my profile! 🚀

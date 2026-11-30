@@ -12,7 +12,11 @@ Currently, I'm expanding my UX/UI portfolio while exploring accessibility, desig
 
 ## 📚 Hoobooks
 
-A mobile application designed to simplify book exchanges between readers.
+A mobile application designed to simplify book exchanges between readers. 
+
+## Design & Prototyping
+Explore the interactive prototypes and visual design concepts developed in Figma:
+- **HooBooks — Talento Tech:** [View Figma Prototype](https://www.figma.com/proto/6ucR7MmokqrHclxteZm0TZ/HooBooks-TalentoTech?node-id=1205-383&p=f&t=yP8Kw3SHZhVKBu9Q-1&scaling=scale-down&content-scaling=fixed&page-id=858%3A124&starting-point-node-id=1205-364&show-proto-sidebar=1)
 
 The project focuses on creating an intuitive user experience through clear navigation, a warm visual identity, and a scalable interface system.
 
@@ -28,6 +32,11 @@ The project focuses on creating an intuitive user experience through clear navig
 ## ♿ NEXA
 
 An accessibility-first platform for virtual learning environments.
+
+## Design & Prototyping
+Explore the interactive prototypes and visual design concepts developed in Figma:
+
+- **Nexa — Web & Mobile:** [View Figma Prototype](https://www.figma.com/proto/apb1QnTCU52qh8qdVghEys/Nexa---web-y-mobile?node-id=254-517&p=f&t=NIjZ6kA4Dz2RVfWp-1&scaling=min-zoom&content-scaling=fixed&page-id=38%3A268&starting-point-node-id=254%3A517&show-proto-sidebar=1)
 
 NEXA aims to improve digital inclusion by providing accessibility tools that help students personalize their learning experience inside educational platforms.
 

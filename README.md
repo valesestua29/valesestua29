@@ -55,6 +55,8 @@ NEXA aims to improve digital inclusion by providing accessibility tools that hel
 
 A responsive website inspired by nature, created to explore interface design principles while balancing aesthetics and usability.
 
+You can view a live demo of this project here: [Serenfolia-Web](https://valesestua29.github.io/Serenfolia-Web/)
+
 **Technologies**
 HTML • CSS • JavaScript
 
@@ -63,6 +65,9 @@ HTML • CSS • JavaScript
 ## ☕ Entre Amigos
 
 A responsive front-end project focused on practicing layout, animations, and modern web interfaces.
+
+You can view a live demo of this project here: [Entre-Amigos-Web](https://valesestua29.github.io/EntreAmigos-Web/)
+
 
 **Technologies**
 HTML • CSS • JavaScript
